@@ -66,6 +66,6 @@ The main highlights of my recent activities are...
 
 <hr>
 
-<a href=“https://github.com/profgavinbrown/profgavinbrown.github.io/edit/main/_pages/about.md”>[edit]</a>
+{% github_edit_link "Edit this page" %}
 
 
