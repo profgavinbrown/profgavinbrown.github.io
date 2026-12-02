@@ -29,8 +29,8 @@ What do I do?
 I work on the theoretical and methodological foundations of Machine Learning.
 I enjoy finding <b>connections</b> and <b>equivalencies</b> between ideas in the jungle of modern ML, with tools from statistics, information theory, and information geometry.  <i>Everything in ML is, ultimately, a special case of something else</i>.<br><br>
 
-I find this strategy can lead to new methods, with strong foundations: e.g. quantifying the <a href="https://www.jmlr.org/papers/volume18/17-514/17-514.pdf">stability (reproducibility) of feature selection algorithms</a>; methods for <a href="https://profgavinbrown.github.io/files/sechidis2014hypothesis.pdf">hypothesis testing in non-standard scenarios</a>; a <a href="https://jmlr.org/papers/volume24/23-0041/23-0041.pdf">new theory of ensemble diversity</a>, and most recently a <a href="https://arxiv.org/abs/2607.15196">new theory of ensemble uncertainty quantification</a>!
-<br>
+I find this strategy can lead to new methods, with strong foundations: e.g. quantifying the <a href="https://www.jmlr.org/papers/volume18/17-514/17-514.pdf">stability (reproducibility) of feature selection algorithms</a>; methods for <a href="https://profgavinbrown.github.io/files/sechidis2014hypothesis.pdf">hypothesis testing in non-standard scenarios</a>; a <a href="https://jmlr.org/papers/volume24/23-0041/23-0041.pdf">new theory of ensemble diversity</a>, and most recently a <a href="https://arxiv.org/abs/2607.15196">new theory of uncertainty quantification</a>!
+<br><br>
 
 Our work has been applied in areas such as predictive policing, clinical trials, and design of efficient ML algorithms for plastic electronics.<br><br>
 
